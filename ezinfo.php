@@ -24,7 +24,8 @@ class ChildrenIndexerInfo
     {
         return array(
             'Name' => 'Children Indexer for eZ Publish 4',
-            'Version' => '1.0.0 alpha',
+            'Version' => '0.0.0.1',
+            'Official status' => 'Approved',
             'Copyright' => 'Copyright (C) 2008 <a href="http://www.seeds.no">Seeds Consulting AS</a>',
             'License' => 'GNU General Public License v2.0'
         );
